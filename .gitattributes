@@ -1,0 +1,20 @@
+# Let git detect text files and store them with LF line endings in the repo
+* text=auto
+
+# Source and config files: always LF, even when checked out on Windows
+*.py   text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.md   text eol=lf
+*.sh   text eol=lf
+
+# Windows scripts need CRLF to run correctly
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Never touch binary files
+*.db   binary
+*.png  binary
+*.zip  binary
