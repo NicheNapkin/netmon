@@ -1,0 +1,4 @@
+rich>=13
+PyYAML>=6
+plyer>=2.1   # optional: desktop notifications on Windows/macOS/Linux
+pytest>=7    # for running the tests

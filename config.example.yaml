@@ -1,0 +1,31 @@
+# Copy this file to config.yaml and edit it. config.yaml is git-ignored.
+# How often to check every device, in seconds
+interval_seconds: 10
+# How long to wait for one ping reply, in seconds
+timeout_seconds: 2
+# Failed checks in a row before a device counts as DOWN (avoids alerts on one lost packet)
+failure_threshold: 2
+# Where downtime history is stored
+database: netmon.db
+
+devices:
+  - name: Google DNS
+    host: 8.8.8.8
+  - name: Cloudflare DNS
+    host: 1.1.1.1
+  - name: Local router
+    host: 192.168.1.1
+
+alerts:
+  desktop: true
+  email:
+    enabled: false
+    smtp_host: smtp.gmail.com
+    smtp_port: 587
+    use_tls: true
+    username: you@example.com
+    # Better: leave this empty and set the NETMON_SMTP_PASSWORD environment variable
+    password: ""
+    from_addr: you@example.com
+    to_addrs:
+      - admin@example.com
