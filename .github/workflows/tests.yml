@@ -1,9 +1,10 @@
 name: tests
 
-# Run on every push and on every pull request
+# Run on every push, on every pull request, and on demand from the Actions tab
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 jobs:
   test:
