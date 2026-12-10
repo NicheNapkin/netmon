@@ -1,6 +1,6 @@
 # netmon
 
-![tests](https://github.com/<YOUR-USERNAME>/netmon/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/NicheNapkin/netmon/actions/workflows/tests.yml/badge.svg)
 
 A small Python tool for network administrators that watches a list of servers, routers
 and other devices, and tells you the moment one becomes unreachable.
